@@ -1,0 +1,1355 @@
+[
+  {
+    "id": 1,
+    "curso": "comecando-programacao",
+    "dificuldade": "facil",
+    "enunciado": "Uma empresa de tecnologia precisa formalizar um material introdutório para novos estagiários, explicando de forma objetiva o que é programação dentro do contexto profissional. Considerando os fundamentos da área, qual definição descreve melhor o que é programação?",
+    "alternativas": [
+      "A arte de desenhar interfaces gráficas para usuários finais",
+      "A resolução de problemas por meio de instruções passadas para um computador executar",
+      "O processo de montar componentes físicos de um computador",
+      "A criação exclusiva de jogos eletrônicos e aplicativos de entretenimento"
+    ],
+    "correta": 1,
+    "explicacao": "O curso define programação como a resolução de problemas por meio de instruções dadas a um computador. As demais alternativas restringem ou distorcem o conceito: programação não se limita a interfaces, hardware ou jogos."
+  },
+  {
+    "id": 2,
+    "curso": "comecando-programacao",
+    "dificuldade": "facil",
+    "enunciado": "Uma equipe de operações precisa automatizar planilhas internas e iniciar projetos de análise de dados, sem orçamento para licenças pagas e com curva de aprendizado curta. Considerando esse cenário, qual linguagem é a mais adequada para esse tipo de uso?",
+    "alternativas": ["Java", "C#", "Python", "Kotlin"],
+    "correta": 2,
+    "explicacao": "O curso cita Python como linguagem simples, associada a ciência de dados e automação. Java é apresentado para sistemas corporativos robustos, C# para back-end e Kotlin para Android."
+  },
+  {
+    "id": 3,
+    "curso": "comecando-programacao",
+    "dificuldade": "facil",
+    "enunciado": "Um profissional iniciante está montando o plano de estudos da carreira e tem dúvida entre começar por React, SQL ou DevOps. Considerando a base necessária para qualquer trilha técnica, o que se recomenda aprender primeiro?",
+    "alternativas": [
+      "Banco de dados SQL",
+      "Lógica de programação",
+      "Frameworks como React",
+      "DevOps e cloud"
+    ],
+    "correta": 1,
+    "explicacao": "A lógica de programação é a base universal que permite estruturar problemas em algoritmos traduzíveis para qualquer linguagem. SQL, React e DevOps são tópicos posteriores, dependentes da lógica."
+  },
+  {
+    "id": 4,
+    "curso": "comecando-programacao",
+    "dificuldade": "facil",
+    "enunciado": "Em uma documentação técnica, um time precisa registrar a definição formal de algoritmo para padronizar a comunicação entre áreas de negócio e desenvolvimento. Considerando os fundamentos, qual definição de algoritmo é a mais correta?",
+    "alternativas": [
+      "Um tipo de banco de dados relacional",
+      "Uma sequência de passos que resolve um problema",
+      "Uma linguagem específica de programação",
+      "Um framework de front-end"
+    ],
+    "correta": 1,
+    "explicacao": "O curso define algoritmo como uma sequência de passos que estrutura a solução de um problema, podendo ser traduzido para qualquer linguagem. Não é banco, linguagem ou framework."
+  },
+  {
+    "id": 5,
+    "curso": "comecando-programacao",
+    "dificuldade": "facil",
+    "enunciado": "Uma agência precisa entregar uma landing page institucional com foco em performance e compatibilidade entre navegadores, sem dependência de frameworks pesados. Considerando o escopo de Front-end, qual conjunto de tecnologias é típico para esse caso?",
+    "alternativas": [
+      "HTML, CSS e JavaScript",
+      "Java, C# e SQL",
+      "Kotlin, Swift e Dart",
+      "Python, R e Pandas"
+    ],
+    "correta": 0,
+    "explicacao": "HTML estrutura o conteúdo, CSS estiliza e JavaScript provê interação — trio clássico do Front-end. As outras opções referem-se a back-end, mobile e ciência de dados."
+  },
+  {
+    "id": 6,
+    "curso": "comecando-programacao",
+    "dificuldade": "facil",
+    "enunciado": "Uma startup quer publicar um app Android nativo com bom desempenho e suporte oficial do Google. Considerando o ecossistema atual, qual linguagem é a indicada para esse desenvolvimento?",
+    "alternativas": ["Swift", "Dart", "Kotlin", "JavaScript"],
+    "correta": 2,
+    "explicacao": "Kotlin é citada como linguagem para Android. Swift é para iOS, Dart é usada com Flutter (multiplataforma) e JavaScript é geral."
+  },
+  {
+    "id": 7,
+    "curso": "comecando-programacao",
+    "dificuldade": "facil",
+    "enunciado": "Um pequeno estúdio precisa lançar o mesmo aplicativo para Android e iOS sem manter duas bases de código separadas, mantendo equipe enxuta. Considerando a stack que usa Dart, qual tecnologia atende esse requisito?",
+    "alternativas": ["React Native", "Flutter", "Angular", "Ionic"],
+    "correta": 1,
+    "explicacao": "O curso indica Flutter (com Dart) para multiplataforma mobile. React Native usa JavaScript, Angular é front-end web e Ionic não é citado."
+  },
+  {
+    "id": 8,
+    "curso": "comecando-programacao",
+    "dificuldade": "facil",
+    "enunciado": "Um desenvolvedor está montando o portfólio técnico para candidatura em vagas júnior e precisa expor o histórico de projetos, commits e qualidade de código. Considerando o padrão de mercado, qual ferramenta é essencial para isso?",
+    "alternativas": ["Stack Overflow", "GitHub", "Trello", "Jira"],
+    "correta": 1,
+    "explicacao": "GitHub é citado como repositório de projetos e portfólio frequentemente pedido em entrevistas. As outras são fóruns ou ferramentas de gestão."
+  },
+  {
+    "id": 9,
+    "curso": "comecando-programacao",
+    "dificuldade": "facil",
+    "enunciado": "Um profissional de tecnologia precisa construir presença pública para registrar aprendizados, acompanhar empresas do setor e ampliar rede de contatos. Considerando o objetivo profissional, qual rede social é a indicada?",
+    "alternativas": ["Twitter", "Instagram", "LinkedIn", "Facebook"],
+    "correta": 2,
+    "explicacao": "O curso recomenda LinkedIn para presença profissional, networking e divulgação do GitHub. As outras não são citadas para esse fim."
+  },
+  {
+    "id": 10,
+    "curso": "comecando-programacao",
+    "dificuldade": "facil",
+    "enunciado": "Uma apresentação institucional sobre oportunidades no setor de tecnologia precisa citar o dado da Brascom referenciado no curso. Considerando a projeção apresentada, quantas vagas em tecnologia haverá no Brasil até 2025?",
+    "alternativas": [
+      "Mais de 200 mil",
+      "Mais de 500 mil",
+      "Mais de 800 mil",
+      "Mais de 1 milhão"
+    ],
+    "correta": 2,
+    "explicacao": "O curso menciona explicitamente mais de 800 mil vagas até 2025 segundo a Brascom. As demais cifras não correspondem ao dado citado."
+  },
+  {
+    "id": 11,
+    "curso": "comecando-programacao",
+    "dificuldade": "medio",
+    "enunciado": "Em uma reunião de planejamento de carreira, um desenvolvedor questiona por que estudar lógica se já sabe Python. Considerando a relação entre algoritmo e linguagem, qual é a justificativa para a lógica ser independente de linguagem?",
+    "alternativas": [
+      "Porque toda linguagem usa exatamente a mesma sintaxe",
+      "Porque o algoritmo, criado uma vez, pode ser traduzido para qualquer linguagem",
+      "Porque a lógica substitui a necessidade de escolher uma linguagem",
+      "Porque computadores entendem lógica natural sem tradução"
+    ],
+    "correta": 1,
+    "explicacao": "O curso diz que o algoritmo é independente da linguagem: criamos uma vez e adaptamos. As outras opções confundem sintaxe, escolha de linguagem ou execução pelo hardware."
+  },
+  {
+    "id": 12,
+    "curso": "comecando-programacao",
+    "dificuldade": "medio",
+    "enunciado": "Em um aplicativo bancário, ao realizar um Pix o sistema precisa validar o saldo do usuário e persistir a atualização da conta. Considerando a arquitetura cliente-servidor, qual camada é responsável por essas operações?",
+    "alternativas": ["Front-end", "Back-end", "Mobile UI", "DNS"],
+    "correta": 1,
+    "explicacao": "Validação e persistência em banco de dados são responsabilidade do Back-end, conforme o exemplo do curso. Front-end e UI lidam com interação visual; DNS é resolução de nomes."
+  },
+  {
+    "id": 13,
+    "curso": "comecando-programacao",
+    "dificuldade": "medio",
+    "enunciado": "Uma equipe quer reduzir o número de linguagens distintas no projeto, usando a mesma stack tanto na interface quanto no servidor. Considerando essa restrição, qual linguagem permite atuar nas duas camadas?",
+    "alternativas": ["Java", "JavaScript", "C#", "Swift"],
+    "correta": 1,
+    "explicacao": "JavaScript é citado como presente no front-end e também no back-end. Java e C# são típicos de back-end; Swift é mobile iOS."
+  },
+  {
+    "id": 14,
+    "curso": "comecando-programacao",
+    "dificuldade": "medio",
+    "enunciado": "Um banco está contratando para sistemas corporativos críticos, com requisitos de segurança e robustez. Em diversas vagas, Java aparece como obrigatório. Considerando o perfil descrito, por que essa linguagem é classificada como robusta?",
+    "alternativas": [
+      "Por ser usada apenas em jogos",
+      "Por ser adequada a sistemas corporativos maiores e oferecer mais segurança ao desenvolvedor",
+      "Por ser a única que compila para várias plataformas",
+      "Por dispensar lógica de programação"
+    ],
+    "correta": 1,
+    "explicacao": "O curso descreve Java como robusta, usada em sistemas corporativos e que 'cerca' o que o dev pode fazer, dando segurança. Os demais itens são incorretos ou genéricos."
+  },
+  {
+    "id": 15,
+    "curso": "comecando-programacao",
+    "dificuldade": "medio",
+    "enunciado": "Um sistema interno precisa consultar e atualizar registros em um banco de dados relacional. Considerando a tecnologia padrão de mercado para esse tipo de operação, qual linguagem é amplamente utilizada?",
+    "alternativas": ["SQL", "HTML", "CSS", "Dart"],
+    "correta": 0,
+    "explicacao": "SQL é citada como linguagem amplamente usada com bancos de dados. HTML/CSS são front-end; Dart é mobile com Flutter."
+  },
+  {
+    "id": 16,
+    "curso": "comecando-programacao",
+    "dificuldade": "medio",
+    "enunciado": "Um estudo de mercado mapeia áreas emergentes em tecnologia além de front-end, back-end e mobile. Considerando o panorama atual do setor, quais áreas se destacam em forte crescimento?",
+    "alternativas": [
+      "Engenharia mecânica",
+      "Segurança da informação e inteligência artificial",
+      "Suporte técnico telefônico",
+      "Diagramação editorial"
+    ],
+    "correta": 1,
+    "explicacao": "O curso cita segurança e inteligência artificial como áreas em crescimento, além de jogos. As outras não pertencem ao escopo de programação descrito."
+  },
+  {
+    "id": 17,
+    "curso": "comecando-programacao",
+    "dificuldade": "medio",
+    "enunciado": "Em um processo seletivo técnico, o recrutador pede o link do GitHub antes do currículo formal. Considerando o critério de avaliação adotado, por que essa prática é tão comum em vagas de tecnologia?",
+    "alternativas": [
+      "Porque substitui o currículo",
+      "Porque permite avaliar nível, qualidade de código e histórico de projetos",
+      "Porque garante emprego automaticamente",
+      "Porque mede tempo de digitação do candidato"
+    ],
+    "correta": 1,
+    "explicacao": "O curso explica que recrutadores usam o GitHub para entender nível, código e projetos. Não substitui currículo, não garante vaga e não mede digitação."
+  },
+  {
+    "id": 18,
+    "curso": "comecando-programacao",
+    "dificuldade": "medio",
+    "enunciado": "Um profissional avalia se vale dedicar tempo a meetups, conferências e comunidades de Discord, em vez de estudar isolado. Considerando o impacto na carreira, qual postura é a recomendada?",
+    "alternativas": [
+      "Evitar para não se distrair",
+      "Participar para trocar experiências e ampliar rede de contatos",
+      "Pagar somente eventos pagos para ter valor",
+      "Frequentar apenas comunidades fechadas de uma única empresa"
+    ],
+    "correta": 1,
+    "explicacao": "O curso recomenda participar de meetups, conferências e grupos no Discord/WhatsApp/Telegram para trocar experiências e networking. As demais opções contradizem o conteúdo."
+  },
+  {
+    "id": 19,
+    "curso": "comecando-programacao",
+    "dificuldade": "medio",
+    "enunciado": "Após concluir o curso introdutório 'Começando em Programação', um aluno precisa definir o próximo passo na trilha de aprendizagem. Considerando a recomendação oficial do programa, qual é a continuidade indicada?",
+    "alternativas": [
+      "Formação avançada em DevOps",
+      "Formação Iniciante em Programação",
+      "Especialização em IA generativa",
+      "Curso de arquitetura de microsserviços"
+    ],
+    "correta": 1,
+    "explicacao": "O curso recomenda explicitamente a Formação Iniciante em Programação como próximo passo para construir base de lógica. DevOps, IA e microsserviços exigem fundamentos prévios."
+  },
+  {
+    "id": 20,
+    "curso": "comecando-programacao",
+    "dificuldade": "medio",
+    "enunciado": "Em um projeto web, a estrutura HTML já está pronta, mas o layout permanece com o estilo padrão do navegador. Considerando o trio Front-end, qual a função do CSS nessa etapa?",
+    "alternativas": [
+      "Estruturar o conteúdo das páginas",
+      "Estilizar visualmente os elementos",
+      "Permitir interação dinâmica com o usuário",
+      "Gerenciar conexões com banco de dados"
+    ],
+    "correta": 1,
+    "explicacao": "CSS cuida da estilização visual. HTML estrutura, JavaScript interage e banco é responsabilidade do back-end."
+  },
+  {
+    "id": 21,
+    "curso": "comecando-programacao",
+    "dificuldade": "dificil",
+    "enunciado": "Uma squad de três desenvolvedores precisa entregar um aplicativo para Android e iOS em 8 semanas, com base de código unificada e equipe reduzida. Considerando essas restrições, qual estratégia é a mais alinhada às boas práticas?",
+    "alternativas": [
+      "Escrever duas bases: Kotlin para Android e Swift para iOS",
+      "Usar Flutter com Dart para uma base única multiplataforma",
+      "Desenvolver apenas web mobile em HTML",
+      "Usar Java apenas no back-end e ignorar mobile"
+    ],
+    "correta": 1,
+    "explicacao": "O curso recomenda Flutter (Dart) justamente para escrever uma vez e publicar nos dois sistemas, ideal para equipes pequenas. As outras opções multiplicam esforço ou ignoram o requisito mobile."
+  },
+  {
+    "id": 22,
+    "curso": "comecando-programacao",
+    "dificuldade": "dificil",
+    "enunciado": "Um profissional planeja sua carreira sabendo que provavelmente trocará de stack ao longo dos anos. Considerando essa realidade, por que aprender lógica antes de uma linguagem específica reduz o retrabalho ao longo do tempo?",
+    "alternativas": [
+      "Porque linguagens novas exigem nunca mais estudar lógica",
+      "Porque o algoritmo independe da sintaxe, sendo reusável ao mudar de stack",
+      "Porque a lógica garante automaticamente performance no código",
+      "Porque elimina a necessidade de testes"
+    ],
+    "correta": 1,
+    "explicacao": "O algoritmo é independente: criado uma vez, é adaptável a qualquer linguagem, reduzindo retrabalho. As outras alternativas confundem lógica com performance ou testes."
+  },
+  {
+    "id": 23,
+    "curso": "comecando-programacao",
+    "dificuldade": "dificil",
+    "enunciado": "Uma desenvolvedora deseja atuar com sistemas corporativos seguros e integração com bancos de dados em uma empresa de grande porte. Considerando esse perfil de atuação, qual combinação de tecnologias é a mais coerente?",
+    "alternativas": [
+      "Swift + Flutter",
+      "Java + SQL",
+      "HTML + CSS",
+      "Dart + Kotlin"
+    ],
+    "correta": 1,
+    "explicacao": "Java é apresentada como robusta para sistemas corporativos e SQL é a linguagem padrão de bancos — combinação coerente. As outras combinam mobile ou apenas front-end."
+  },
+  {
+    "id": 24,
+    "curso": "comecando-programacao",
+    "dificuldade": "dificil",
+    "enunciado": "Um profissional iniciante quer reduzir o tempo até a primeira contratação em tecnologia, montando uma estratégia integrada de visibilidade técnica. Considerando o que o mercado valoriza, qual é o pacote mais completo?",
+    "alternativas": [
+      "Estudar sozinho sem publicar nada",
+      "Manter GitHub ativo, LinkedIn atualizado, postar aprendizados e participar de comunidades",
+      "Enviar currículos em massa sem portfólio",
+      "Focar apenas em certificações pagas"
+    ],
+    "correta": 1,
+    "explicacao": "O curso integra GitHub, LinkedIn, conteúdo e comunidades como pacote para visibilidade. Estudo isolado, spam de currículos ou só certificados não constroem reputação visível."
+  },
+  {
+    "id": 25,
+    "curso": "comecando-programacao",
+    "dificuldade": "dificil",
+    "enunciado": "Em uma reunião sobre desenvolvimento profissional, um líder técnico defende a manutenção de uma rotina contínua de estudos mesmo após a contratação. Considerando o contexto da área, qual é a justificativa para essa exigência?",
+    "alternativas": [
+      "Porque a área é estática e exige decorar pouca coisa",
+      "Porque a área é dinâmica, com surgimento constante de novas tecnologias e linguagens",
+      "Porque empresas exigem PhD para qualquer vaga",
+      "Porque sem isso o GitHub é deletado"
+    ],
+    "correta": 1,
+    "explicacao": "O curso afirma que a área é muito dinâmica, com novas formas constantes de atender demandas, exigindo rotina de estudo. Os demais itens são falsos ou exagerados."
+  },
+
+  {
+    "id": 26,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "facil",
+    "enunciado": "Em uma capacitação corporativa sobre soft skills, o facilitador apresenta o modelo das emoções básicas adotado pelo programa. Considerando a referência teórica do curso, quais são as seis emoções básicas estudadas?",
+    "alternativas": [
+      "Amor, ódio, ciúme, inveja, orgulho e calma",
+      "Nojo, raiva, medo, surpresa, felicidade e tristeza",
+      "Ansiedade, paz, euforia, mágoa, esperança e culpa",
+      "Vergonha, coragem, paciência, fúria, alegria e tédio"
+    ],
+    "correta": 1,
+    "explicacao": "O curso adota as seis emoções básicas: nojo, raiva, medo, surpresa, felicidade e tristeza. As outras opções misturam sentimentos secundários ou estados de ânimo."
+  },
+  {
+    "id": 27,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "facil",
+    "enunciado": "Em um treinamento sobre liderança, um participante afirma que ser emocionalmente inteligente é não sentir nada no trabalho. Considerando a definição técnica, qual é o conceito correto de inteligência emocional?",
+    "alternativas": [
+      "Reprimir emoções para parecer racional",
+      "Reconhecer, compreender e gerenciar as próprias emoções e as dos outros",
+      "Eliminar emoções negativas para sempre",
+      "Ter sempre bom humor"
+    ],
+    "correta": 1,
+    "explicacao": "O curso define inteligência emocional como reconhecer, compreender e gerenciar emoções próprias e alheias. Repressão e eliminação contrariam o conceito."
+  },
+  {
+    "id": 28,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "facil",
+    "enunciado": "Em um processo de avaliação 360 graus, o RH pede que cada profissional registre o que entende por autoconhecimento como pilar do desenvolvimento. Considerando o referencial do curso, qual é a melhor definição?",
+    "alternativas": [
+      "Conhecer apenas seus pontos fortes",
+      "Conhecer pensamentos, emoções, valores e comportamentos próprios",
+      "Saber tudo sobre os outros",
+      "Memorizar dados pessoais"
+    ],
+    "correta": 1,
+    "explicacao": "Autoconhecimento engloba pensamentos, emoções, valores e comportamentos próprios. Limitar a pontos fortes ou conhecer outros não corresponde à definição."
+  },
+  {
+    "id": 29,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "facil",
+    "enunciado": "Em um programa de bem-estar corporativo, uma equipe de RH precisa explicar o conceito de mindfulness aos colaboradores antes de uma prática guiada. Considerando o conceito formal, o que significa essa prática?",
+    "alternativas": [
+      "Estar mentalmente em outro lugar",
+      "Atenção plena ao momento presente, sem julgamento",
+      "Pensar no futuro constantemente",
+      "Esvaziar a mente de qualquer pensamento"
+    ],
+    "correta": 1,
+    "explicacao": "Mindfulness é atenção plena ao presente, sem julgamento. Não é distração, projeção futura nem vazio mental."
+  },
+  {
+    "id": 30,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "facil",
+    "enunciado": "Em um treinamento de oratória para apresentações comerciais, o instrutor aborda paralinguagem como componente da comunicação. Considerando o termo técnico, a que esse conceito se refere?",
+    "alternativas": [
+      "Idiomas estrangeiros",
+      "Tom de voz, ritmo, volume e elementos que acompanham a fala",
+      "Linguagem de programação paralela",
+      "Escrita formal"
+    ],
+    "correta": 1,
+    "explicacao": "Paralinguagem são os elementos vocais não-verbais (tom, ritmo, volume) que acompanham a fala. As outras opções confundem com idiomas ou tecnologia."
+  },
+  {
+    "id": 31,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "facil",
+    "enunciado": "Em um material sobre segurança comportamental, um profissional precisa identificar a emoção básica que sinaliza ameaça e ativa respostas de proteção. Considerando a função adaptativa, qual emoção é a mais associada a esse mecanismo?",
+    "alternativas": ["Felicidade", "Surpresa", "Medo", "Nojo"],
+    "correta": 2,
+    "explicacao": "O medo sinaliza ameaça e ativa proteção/fuga. Surpresa é reação a inesperado, felicidade reforça comportamentos e nojo rejeita o nocivo."
+  },
+  {
+    "id": 32,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "facil",
+    "enunciado": "Em uma reunião de feedback, um colaborador recebe críticas duras mas consegue se conter e responder de forma profissional. Considerando os pilares da inteligência emocional, esse comportamento demonstra autogestão emocional principalmente por:",
+    "alternativas": [
+      "Esconder o que sente dos outros",
+      "Regular impulsos e respostas emocionais de forma adaptativa",
+      "Agir conforme o primeiro impulso",
+      "Delegar suas emoções a terceiros"
+    ],
+    "correta": 1,
+    "explicacao": "Autogestão é regular impulsos e respostas adaptativamente. Esconder, agir impulsivo ou delegar não regulam emoções."
+  },
+  {
+    "id": 33,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "facil",
+    "enunciado": "Em uma equipe ágil, um líder percebe que uma desenvolvedora está abatida durante a daily e procura compreender o que ela está vivenciando. Considerando os pilares da inteligência emocional, esse comportamento se relaciona com consciência social, que se refere a:",
+    "alternativas": [
+      "Acompanhar notícias políticas",
+      "Perceber e compreender emoções, necessidades e perspectivas dos outros",
+      "Trabalhar em ONGs obrigatoriamente",
+      "Ter muitos seguidores em redes sociais"
+    ],
+    "correta": 1,
+    "explicacao": "Consciência social é empatia: perceber e compreender o outro. As demais confundem com militância, voluntariado ou popularidade."
+  },
+  {
+    "id": 34,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "facil",
+    "enunciado": "Em um treinamento sobre comportamento no trabalho, o facilitador descreve profissionais que agem em piloto automático ao longo do dia. Considerando o conceito apresentado, o que significa esse padrão?",
+    "alternativas": [
+      "Tomar decisões muito conscientes",
+      "Reagir habitualmente sem reflexão sobre o que sentimos e fazemos",
+      "Planejar o dia em detalhes",
+      "Usar inteligência artificial para decidir"
+    ],
+    "correta": 1,
+    "explicacao": "Piloto automático é reagir por hábito sem consciência. As outras descrevem decisão consciente, planejamento ou tecnologia."
+  },
+  {
+    "id": 35,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "facil",
+    "enunciado": "Em um workshop de gestão de estresse, uma profissional tensa antes de uma apresentação executiva quer testar uma técnica corporal rápida. Considerando a prática citada no curso, qual é a proposta da acupressão?",
+    "alternativas": [
+      "Aplicar agulhas em pontos do corpo",
+      "Pressionar pontos do corpo para aliviar tensões e regular emoções",
+      "Massagear apenas a face",
+      "Realizar exercícios cardiovasculares intensos"
+    ],
+    "correta": 1,
+    "explicacao": "Acupressão usa pressão (não agulhas) em pontos para aliviar tensões. Acupuntura usa agulhas; massagem facial e cardio são outras práticas."
+  },
+  {
+    "id": 36,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "medio",
+    "enunciado": "Em uma formação sobre regulação emocional, o instrutor revisa a Teoria ABCDE de Albert Ellis com os participantes. Considerando o modelo apresentado, o que representa a letra 'B'?",
+    "alternativas": [
+      "Behavior (comportamento)",
+      "Belief (crença sobre o evento)",
+      "Background (histórico pessoal)",
+      "Body (resposta corporal)"
+    ],
+    "correta": 1,
+    "explicacao": "Em Ellis, A=evento ativador, B=crença (belief), C=consequência emocional, D=disputa da crença, E=novo efeito. As demais opções confundem com outras teorias."
+  },
+  {
+    "id": 37,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "medio",
+    "enunciado": "Em um estudo de caso, dois profissionais passam pelo mesmo feedback negativo e reagem de formas opostas: um se motiva, outro se desestabiliza. Considerando a Teoria ABCDE, o que mais influencia a reação emocional?",
+    "alternativas": [
+      "O evento em si",
+      "A crença/interpretação que fazemos sobre o evento",
+      "A genética",
+      "O clima do dia"
+    ],
+    "correta": 1,
+    "explicacao": "Ellis defende que não é o evento (A), mas a crença (B) sobre ele que gera a consequência emocional (C). Genética e clima não são o foco da teoria."
+  },
+  {
+    "id": 38,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "medio",
+    "enunciado": "Em um exercício de mapeamento de autopercepção dentro de um programa de desenvolvimento humano, o facilitador propõe que cada participante avalie três dimensões pessoais. Considerando o referencial do curso, qual tríade compõe a autopercepção?",
+    "alternativas": [
+      "Disciplina, foco e produtividade",
+      "Respeito próprio, autoconhecimento e autoatualização",
+      "Memória, atenção e raciocínio",
+      "Dieta, exercício e sono"
+    ],
+    "correta": 1,
+    "explicacao": "O curso destaca respeito próprio, autoconhecimento e autoatualização como pilares da autopercepção. As outras tríades pertencem a outros temas."
+  },
+  {
+    "id": 39,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "medio",
+    "enunciado": "Em uma situação de alta ansiedade antes de uma avaliação, um profissional decide ouvir música por 15 minutos para reduzir a intensidade emocional. Considerando o uso adequado da técnica, por que distrações podem ser úteis no manejo de emoções intensas?",
+    "alternativas": [
+      "Porque eliminam a emoção definitivamente",
+      "Porque reduzem a intensidade momentaneamente, permitindo retomar a regulação",
+      "Porque substituem terapia profissional",
+      "Porque impedem qualquer aprendizado emocional"
+    ],
+    "correta": 1,
+    "explicacao": "Distração reduz intensidade no curto prazo para permitir resposta mais regulada depois. Não elimina a emoção nem substitui terapia."
+  },
+  {
+    "id": 40,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "medio",
+    "enunciado": "Em uma reunião de equipe, um líder percebe que um colaborador mantém expressão facial fechada mesmo afirmando estar bem. Considerando o papel das expressões na comunicação não-verbal, por que elas são importantes para a leitura emocional?",
+    "alternativas": [
+      "São totalmente culturais e variam por país",
+      "Comunicam emoções de forma muitas vezes universal e involuntária",
+      "Sempre escondem o que sentimos",
+      "Só importam em fotos"
+    ],
+    "correta": 1,
+    "explicacao": "Expressões faciais das emoções básicas têm forte componente universal e involuntário, comunicando estado interno. As demais opções negam essa universalidade."
+  },
+  {
+    "id": 41,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "medio",
+    "enunciado": "Em um projeto em grupo dentro de uma equipe multidisciplinar, surgem ruídos de comunicação entre integrantes durante as entregas. Considerando os pilares da inteligência emocional, gestão de relacionamentos depende fortemente de:",
+    "alternativas": [
+      "Imposição de opiniões",
+      "Empatia, comunicação clara e regulação emocional própria",
+      "Evitar conflitos a qualquer custo",
+      "Ser sempre concordante"
+    ],
+    "correta": 1,
+    "explicacao": "Gerir relações exige empatia, comunicação clara e autogestão. Imposição, evitar conflito ou submissão sabotam relacionamentos saudáveis."
+  },
+  {
+    "id": 42,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "medio",
+    "enunciado": "Em um material sobre as funções adaptativas das emoções, o instrutor descreve o nojo como reação evolutiva diante de estímulos específicos. Considerando essa função, qual é o papel adaptativo do nojo?",
+    "alternativas": [
+      "Aproximar do que é nutritivo",
+      "Afastar do que é potencialmente nocivo ou contaminante",
+      "Aumentar a euforia",
+      "Estimular o sono"
+    ],
+    "correta": 1,
+    "explicacao": "Nojo evolutivamente afasta de substâncias ou situações potencialmente nocivas. As demais funções pertencem a outras emoções ou estados."
+  },
+  {
+    "id": 43,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "medio",
+    "enunciado": "Em uma conversa difícil com um stakeholder, um profissional percebe a irritação subindo e respira fundo antes de responder. Considerando o ciclo de regulação emocional, reconhecer a emoção é o primeiro passo para:",
+    "alternativas": [
+      "Reprimi-las",
+      "Regulá-las de forma adaptativa",
+      "Transferi-las a outros",
+      "Ignorá-las completamente"
+    ],
+    "correta": 1,
+    "explicacao": "Sem reconhecer não há como regular. Repressão, transferência e negação são respostas mal-adaptativas."
+  },
+  {
+    "id": 44,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "medio",
+    "enunciado": "Em uma discussão técnica sobre vocabulário emocional, um participante usa emoção e sentimento como sinônimos no mesmo relatório. Considerando a distinção conceitual do curso, qual é a diferença entre os dois?",
+    "alternativas": [
+      "São exatamente a mesma coisa",
+      "Emoção é resposta corporal mais imediata; sentimento envolve interpretação cognitiva mais duradoura",
+      "Sentimento dura segundos; emoção dura horas",
+      "Emoção é racional; sentimento é instintivo"
+    ],
+    "correta": 1,
+    "explicacao": "Emoção é reação rápida e corporal; sentimento é a interpretação consciente mais duradoura. As outras opções invertem ou confundem os conceitos."
+  },
+  {
+    "id": 45,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "medio",
+    "enunciado": "Em um programa de desenvolvimento de líderes, o instrutor enfatiza o autoconhecimento como base antes de abordar empatia e gestão de equipes. Considerando os pilares da inteligência emocional, por que ele sustenta os demais?",
+    "alternativas": [
+      "Porque substitui a empatia",
+      "Porque sem conhecer a si próprio é difícil gerir-se ou entender os outros",
+      "Porque automatiza decisões",
+      "Porque elimina conflitos"
+    ],
+    "correta": 1,
+    "explicacao": "Autoconhecimento sustenta autogestão, consciência social e gestão de relacionamentos. Não substitui empatia nem elimina conflitos."
+  },
+  {
+    "id": 46,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "dificil",
+    "enunciado": "Em um caso analisado em workshop, Maria recebe uma crítica no trabalho e reage com fúria, interpretando o evento como prova de sua incompetência. Considerando a Teoria ABCDE, qual a aplicação correta do passo D?",
+    "alternativas": [
+      "Aceitar a crença automática como verdade absoluta",
+      "Disputar/questionar a crença ('a crítica significa que sou incompetente?') buscando evidências",
+      "Reprimir a raiva fingindo que nada aconteceu",
+      "Revidar imediatamente para se proteger"
+    ],
+    "correta": 1,
+    "explicacao": "D é o passo de disputa: questionar a crença irracional com evidências. Aceitar, reprimir ou revidar não correspondem ao método de Ellis."
+  },
+  {
+    "id": 47,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "dificil",
+    "enunciado": "Em uma reunião tensa com um cliente importante, João nota o coração acelerado e a respiração curta enquanto tenta manter o profissionalismo. Considerando o pilar de autogestão, qual estratégia é a mais coerente?",
+    "alternativas": [
+      "Sair da reunião sem aviso para sempre",
+      "Praticar respiração consciente e nomear a emoção que está sentindo",
+      "Negar o que sente e continuar reagindo no automático",
+      "Acusar os outros pela sua reação"
+    ],
+    "correta": 1,
+    "explicacao": "Respiração e nomear a emoção interrompem o piloto automático e regulam a resposta. Sair, negar ou acusar não regulam internamente."
+  },
+  {
+    "id": 48,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "dificil",
+    "enunciado": "Em uma retrospectiva de sprint, a líder técnica escuta ativamente cada desenvolvedor, valida as frustrações expressas e ajusta a comunicação para os ciclos seguintes. Considerando os pilares da inteligência emocional, essa postura demonstra principalmente:",
+    "alternativas": [
+      "Apenas autoconhecimento",
+      "Consciência social e gestão de relacionamentos",
+      "Somente autogestão",
+      "Falta de inteligência emocional"
+    ],
+    "correta": 1,
+    "explicacao": "Escutar e ajustar comunicação evidenciam empatia (consciência social) e gestão de relacionamentos. Autoconhecimento e autogestão são pré-requisitos, mas o foco aqui é o outro."
+  },
+  {
+    "id": 49,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "dificil",
+    "enunciado": "Em uma cultura organizacional onde profissionais reprimem emoções para 'não criar problema', surgem sinais de adoecimento e queda de engajamento no longo prazo. Considerando os fundamentos da inteligência emocional, por que reprimir é desaconselhado?",
+    "alternativas": [
+      "Porque reduz a produtividade momentânea",
+      "Porque impede o reconhecimento e a regulação, acumulando tensões e prejudicando saúde e relações",
+      "Porque é proibido em empresas",
+      "Porque emoções não existem de fato"
+    ],
+    "correta": 1,
+    "explicacao": "Repressão bloqueia o reconhecimento (1º passo) e acumula tensão, afetando saúde e relações. As outras alternativas trivializam ou negam emoções."
+  },
+  {
+    "id": 50,
+    "curso": "inteligencia-emocional",
+    "dificuldade": "dificil",
+    "enunciado": "Após um atrito significativo com um colega de projeto, um profissional precisa agir de forma madura para preservar a relação e a entrega. Considerando a integração dos quatro pilares (autoconhecimento, autogestão, consciência social, gestão de relacionamentos), qual cenário ilustra melhor essa integração?",
+    "alternativas": [
+      "Engolir a raiva e nunca falar sobre",
+      "Perceber a raiva, regular a resposta, considerar a perspectiva do colega e propor um diálogo construtivo",
+      "Reagir impulsivamente e depois pedir desculpas",
+      "Delegar a outro lidar com seu conflito"
+    ],
+    "correta": 1,
+    "explicacao": "A sequência percepção→regulação→empatia→diálogo cobre os quatro pilares. As demais omitem etapas-chave do ciclo emocional."
+  },
+
+  {
+    "id": 51,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "facil",
+    "enunciado": "Em uma dinâmica de propósito profissional dentro de um programa de carreira, o facilitador apresenta o modelo IKIGAI para orientar decisões de longo prazo. Considerando o referencial do curso, quais são os quatro pilares desse conceito?",
+    "alternativas": [
+      "O que você ama, o que sabe fazer bem, o que o mundo precisa e pelo que pode ser pago",
+      "Família, trabalho, lazer e estudo",
+      "Corpo, mente, espírito e dinheiro",
+      "Curto, médio, longo prazo e legado"
+    ],
+    "correta": 0,
+    "explicacao": "IKIGAI cruza: o que ama, no que é bom, o que o mundo precisa e pelo que pode receber. As outras opções confundem com áreas da vida ou planejamento."
+  },
+  {
+    "id": 52,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "facil",
+    "enunciado": "Em uma discussão sobre desenvolvimento de habilidades, um profissional afirma que 'ou se nasce bom em matemática, ou não'. Considerando o conceito de mindset de crescimento de Carol Dweck, qual é a posição correta?",
+    "alternativas": [
+      "Inteligência é fixa desde o nascimento",
+      "Habilidades podem ser desenvolvidas com esforço, estratégia e prática",
+      "Apenas talentos natos têm sucesso",
+      "Erros devem ser evitados a qualquer custo"
+    ],
+    "correta": 1,
+    "explicacao": "Crescimento = habilidades se desenvolvem com esforço/estratégia. As outras descrevem o mindset fixo ou crenças contrárias."
+  },
+  {
+    "id": 53,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "facil",
+    "enunciado": "Em um estudo dirigido sobre SQL, um analista senta para resolver um exercício específico que exige atenção concentrada. Considerando o modelo de pensamento focado, como o cérebro opera nesse modo?",
+    "alternativas": [
+      "Faz conexões livres e divaga",
+      "Concentra atenção em conceitos já conhecidos para resolver problemas",
+      "Desliga completamente",
+      "Dorme"
+    ],
+    "correta": 1,
+    "explicacao": "Modo focado concentra atenção em conhecimento existente. Modo difuso é o que faz conexões livres."
+  },
+  {
+    "id": 54,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "facil",
+    "enunciado": "Em uma rotina de estudos com alto índice de dispersão, um profissional decide adotar a técnica Pomodoro. Considerando a configuração clássica apresentada no curso, qual é a duração dos ciclos?",
+    "alternativas": [
+      "60 minutos de foco e 1 minuto de pausa",
+      "Cerca de 20-25 minutos de foco seguidos de uma pausa curta",
+      "5 minutos de foco e 30 de pausa",
+      "Estudar 8 horas seguidas sem pausa"
+    ],
+    "correta": 1,
+    "explicacao": "O curso menciona ~20 minutos de foco com pausa. As outras opções distorcem a proporção foco/pausa."
+  },
+  {
+    "id": 55,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "facil",
+    "enunciado": "Em uma palestra sobre carreira em tecnologia, o conceito de lifelong learning é apresentado como diferencial competitivo. Considerando a definição formal, o que esse conceito significa?",
+    "alternativas": [
+      "Estudar até o diploma e parar",
+      "Aprender continuamente ao longo da vida",
+      "Aprender só na infância",
+      "Aprender somente em cursos pagos"
+    ],
+    "correta": 1,
+    "explicacao": "Aprendizagem contínua e vitalícia é o conceito. As demais limitam o aprendizado a fases ou formatos."
+  },
+  {
+    "id": 56,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "facil",
+    "enunciado": "Em um projeto de pesquisa contínua sobre engenharia de prompt, um analista quer ser notificado automaticamente sempre que surgir conteúdo novo sobre o termo. Considerando a ferramenta citada no curso, qual é a indicada?",
+    "alternativas": ["Google Alerts", "Photoshop", "Excel", "Notepad"],
+    "correta": 0,
+    "explicacao": "Google Alerts notifica sobre novos conteúdos com palavras-chave. As outras não servem para monitoramento de termos."
+  },
+  {
+    "id": 57,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "facil",
+    "enunciado": "Em uma rotina de consumo de conteúdo técnico, um profissional precisa salvar artigos longos para leitura posterior em momentos disponíveis. Considerando a ferramenta apresentada no curso, qual é a função do Pocket?",
+    "alternativas": [
+      "Editar vídeos",
+      "Salvar artigos e conteúdos para ler depois",
+      "Gerar contratos",
+      "Fazer videochamadas"
+    ],
+    "correta": 1,
+    "explicacao": "Pocket é app para salvar conteúdo e ler depois. As outras opções não correspondem à função do app."
+  },
+  {
+    "id": 58,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "facil",
+    "enunciado": "Em uma disciplina densa da faculdade, um estudante precisa organizar visualmente um tema complexo com várias subáreas e relações entre conceitos. Considerando a técnica indicada, qual é a principal função dos mapas mentais?",
+    "alternativas": [
+      "Decorar palavras sem entender",
+      "Organizar visualmente ideias e relações entre conceitos",
+      "Criar contratos jurídicos",
+      "Substituir o estudo"
+    ],
+    "correta": 1,
+    "explicacao": "Mapas mentais organizam visualmente ideias e relações. Não substituem estudo nem servem para decoração mecânica."
+  },
+  {
+    "id": 59,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "facil",
+    "enunciado": "Em uma rotina intensa de estudos, um profissional decide cortar exercício físico e sono por acreditar que rende mais tempo dedicado aos livros. Considerando as evidências citadas no curso (ex: OHSU), por que essas práticas importam para o aprendizado?",
+    "alternativas": [
+      "Não têm relação com a cognição",
+      "Beneficiam estruturas como o hipocampo e a consolidação da memória",
+      "Atrapalham o foco",
+      "Só importam para atletas"
+    ],
+    "correta": 1,
+    "explicacao": "O curso cita estudos (ex: OHSU) ligando exercício e sono ao hipocampo e memória. As demais opções contradizem evidências."
+  },
+  {
+    "id": 60,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "facil",
+    "enunciado": "Em uma sessão sobre mentalidade, o facilitador pede aos participantes que identifiquem padrões de discurso característicos do mindset fixo. Considerando o referencial, qual é a característica central desse mindset?",
+    "alternativas": [
+      "Acreditar que talentos são imutáveis",
+      "Buscar desafios para crescer",
+      "Ver erros como aprendizado",
+      "Pedir feedback constantemente"
+    ],
+    "correta": 0,
+    "explicacao": "Fixo = talentos imutáveis. As outras três descrevem o mindset de crescimento."
+  },
+  {
+    "id": 61,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "medio",
+    "enunciado": "Em uma análise sobre criatividade, observa-se que muitos insights surgem em momentos relaxados (banho, caminhada) e não na frente da tela. Considerando a alternância entre modos de pensamento, por que ela melhora a resolução de problemas?",
+    "alternativas": [
+      "Porque o difuso permite conexões criativas entre conhecimentos consolidados no focado",
+      "Porque o difuso elimina a necessidade de estudar",
+      "Porque o focado deve ser usado 24h por dia",
+      "Porque ambos são iguais e a alternância não importa"
+    ],
+    "correta": 0,
+    "explicacao": "Difuso faz conexões livres com material consolidado no focado, gerando insights. As outras opções são incorretas."
+  },
+  {
+    "id": 62,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "medio",
+    "enunciado": "Em uma dinâmica de IKIGAI, um participante preenche os quatro pilares e identifica uma área de sobreposição. Considerando o conceito, o que surge quando se cruza o que ama, faz bem, o mundo precisa e pode pagar?",
+    "alternativas": [
+      "Apenas hobby",
+      "Razão de ser/propósito alinhado a vocação, missão, profissão e paixão",
+      "Aposentadoria precoce",
+      "Procrastinação"
+    ],
+    "correta": 1,
+    "explicacao": "O cruzamento dos quatro pilares forma o propósito (razão de ser). As outras opções não correspondem ao conceito."
+  },
+  {
+    "id": 63,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "medio",
+    "enunciado": "Em uma rotina de estudo, um profissional defende eliminar pausas para maximizar tempo produtivo. Considerando o método Pomodoro e a neurociência associada, por que pausas curtas favorecem o aprendizado?",
+    "alternativas": [
+      "Porque interrompem definitivamente o raciocínio",
+      "Porque permitem ao cérebro entrar em modo difuso e consolidar informação",
+      "Porque dispensam revisão",
+      "Porque aumentam a fadiga"
+    ],
+    "correta": 1,
+    "explicacao": "Pausas ativam modo difuso e ajudam consolidação. As demais negam o mecanismo."
+  },
+  {
+    "id": 64,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "medio",
+    "enunciado": "Em uma análise de bloqueios de aprendizagem, um estudante relata travar diariamente ao iniciar exercícios novos por medo de errar. Considerando o referencial do curso, quais são barreiras emocionais típicas?",
+    "alternativas": [
+      "Acesso à internet rápida",
+      "Medo de errar, ansiedade e baixa autoconfiança",
+      "Ter uma mesa organizada",
+      "Estar em um curso pago"
+    ],
+    "correta": 1,
+    "explicacao": "Medo, ansiedade e baixa confiança são barreiras emocionais clássicas. As demais são fatores externos ou facilitadores."
+  },
+  {
+    "id": 65,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "medio",
+    "enunciado": "Em um diagnóstico de baixa produtividade em estudos, identifica-se sono insuficiente, alimentação irregular e ambiente desconfortável. Considerando o referencial do curso, quais são barreiras físicas ao aprendizado?",
+    "alternativas": [
+      "Sono insuficiente, fome e ambiente desconfortável",
+      "Curiosidade elevada",
+      "Boa iluminação",
+      "Tempo livre disponível"
+    ],
+    "correta": 0,
+    "explicacao": "Sono ruim, fome e ambiente ruim prejudicam fisicamente o aprendizado. As outras opções são facilitadores."
+  },
+  {
+    "id": 66,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "medio",
+    "enunciado": "Em um projeto de UI design, uma equipe precisa organizar referências visuais em painéis temáticos para acelerar a curadoria. Considerando a ferramenta citada no curso, qual é a função do Pinterest?",
+    "alternativas": [
+      "Programar servidores",
+      "Curadoria visual de referências e inspirações organizadas em boards",
+      "Editar vídeos longos",
+      "Realizar compras com cashback"
+    ],
+    "correta": 1,
+    "explicacao": "Pinterest organiza referências visuais em painéis. As outras funções não pertencem ao Pinterest."
+  },
+  {
+    "id": 67,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "medio",
+    "enunciado": "Em um time de desenvolvimento, um júnior reluta em pedir feedback do tech lead sobre seu primeiro pull request por receio de exposição. Considerando o mindset de crescimento, por que essa prática é coerente com ele?",
+    "alternativas": [
+      "Porque expõe fragilidades para humilhação",
+      "Porque oferece informação para ajustar estratégia e desenvolver habilidades",
+      "Porque substitui estudo",
+      "Porque garante promoção imediata"
+    ],
+    "correta": 1,
+    "explicacao": "Feedback alimenta ajuste de estratégia, central no mindset de crescimento. As outras opções distorcem o objetivo."
+  },
+  {
+    "id": 68,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "medio",
+    "enunciado": "Em véspera de uma avaliação técnica importante, um candidato avalia se vira a noite estudando ou dorme. Considerando os mecanismos cognitivos do curso, dormir bem após estudar contribui para:",
+    "alternativas": [
+      "Apagar tudo que foi aprendido",
+      "Consolidar a memória do que foi estudado",
+      "Aumentar o estresse",
+      "Reduzir o tempo de aprendizado a zero"
+    ],
+    "correta": 1,
+    "explicacao": "Sono consolida memória. As outras opções contradizem a neurociência citada."
+  },
+  {
+    "id": 69,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "medio",
+    "enunciado": "Em uma conversa sobre carreira, um profissional recém-formado afirma que 'agora chega de estudar'. Considerando o conceito de lifelong learning aplicado à área de tecnologia, qual postura é a mais coerente?",
+    "alternativas": [
+      "Aprender uma linguagem e nunca mais estudar",
+      "Manter rotina contínua de estudos e atualizações",
+      "Esperar a empresa pagar todo treinamento",
+      "Evitar comunidades"
+    ],
+    "correta": 1,
+    "explicacao": "Tecnologia muda rápido, exigindo aprendizado contínuo. As demais limitam evolução profissional."
+  },
+  {
+    "id": 70,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "medio",
+    "enunciado": "Em um processo de coaching, uma profissional sem motivação para estudar começa a mapear seu IKIGAI. Considerando o impacto sobre o aprendizado, por que essa descoberta ajuda nos estudos?",
+    "alternativas": [
+      "Porque aumenta motivação intrínseca ao alinhar estudo a propósito",
+      "Porque dispensa esforço",
+      "Porque garante renda passiva imediata",
+      "Porque elimina necessidade de prática"
+    ],
+    "correta": 0,
+    "explicacao": "Alinhar estudo ao propósito eleva motivação intrínseca, sustentando esforço. As outras opções são irreais."
+  },
+  {
+    "id": 71,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "dificil",
+    "enunciado": "Em uma sessão de estudo, um aluno trava em um exercício de algoritmo há duas horas e está exausto, sem progresso aparente. Considerando os modos de pensamento abordados no curso, qual é a melhor conduta?",
+    "alternativas": [
+      "Continuar focando indefinidamente, sem pausa",
+      "Fazer pausa, caminhar ou dormir, ativando o modo difuso para retornar com nova perspectiva",
+      "Desistir do tema permanentemente",
+      "Trocar de carreira"
+    ],
+    "correta": 1,
+    "explicacao": "Travas no modo focado pedem modo difuso (pausa, caminhada, sono). Persistir ou desistir não são as respostas do curso."
+  },
+  {
+    "id": 72,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "dificil",
+    "enunciado": "Em uma conversa sobre carreira, uma profissional afirma: 'não nasci pra matemática, nunca vou aprender'. Considerando os mindsets de Carol Dweck, qual é o diagnóstico e o caminho de mudança?",
+    "alternativas": [
+      "Mindset de crescimento; deveria continuar",
+      "Mindset fixo; mudaria reconhecendo que habilidade se desenvolve com prática e estratégia",
+      "Não é mindset, é genética imutável",
+      "Mindset de crescimento; deveria abandonar"
+    ],
+    "correta": 1,
+    "explicacao": "A frase mostra mindset fixo. A mudança vem ao adotar a crença de que prática deliberada desenvolve habilidade."
+  },
+  {
+    "id": 73,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "dificil",
+    "enunciado": "Em uma análise de carreira, uma profissional identifica que ama design, é boa em ensinar, percebe demanda por cursos e pode monetizar essa atuação. Considerando o IKIGAI, qual caminho é mais coerente?",
+    "alternativas": [
+      "Esconder o talento",
+      "Estruturar carreira como educador/criador de conteúdo em design, integrando os quatro pilares",
+      "Mudar de área aleatoriamente",
+      "Apostar só em hobbies não remunerados"
+    ],
+    "correta": 1,
+    "explicacao": "Quando todos os pilares convergem, o caminho coerente é estruturar a atuação nesse cruzamento. As outras opções ignoram a convergência."
+  },
+  {
+    "id": 74,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "dificil",
+    "enunciado": "Em uma estratégia de aprendizado contínuo, um profissional integra Pocket, Google Alerts, Pinterest e LinkedIn como fontes curadas em vez de buscas dispersas. Considerando o conceito de lifelong learning, por que isso potencializa o aprendizado?",
+    "alternativas": [
+      "Porque substitui prática deliberada",
+      "Porque cria um fluxo curado de informação que reduz fricção para estudar continuamente",
+      "Porque torna o estudo opcional",
+      "Porque elimina a necessidade de cursos"
+    ],
+    "correta": 1,
+    "explicacao": "Curadoria reduz fricção e mantém o fluxo de aprendizado contínuo. Não substitui prática nem dispensa cursos."
+  },
+  {
+    "id": 75,
+    "curso": "aprender-a-aprender",
+    "dificuldade": "dificil",
+    "enunciado": "Em um plano de desenvolvimento de 30 dias, um profissional combina Pomodoro, exercício físico, sono adequado e mindset de crescimento. Considerando a interação entre essas práticas, qual é o efeito esperado?",
+    "alternativas": [
+      "Anular qualquer efeito por excesso de método",
+      "Criar sinergia: foco gerenciado, cérebro descansado, memória consolidada e crença que sustenta esforço",
+      "Eliminar a necessidade de praticar",
+      "Substituir mentores e feedback"
+    ],
+    "correta": 1,
+    "explicacao": "Essas práticas se reforçam: cognição preparada + crença que sustenta esforço. As outras opções negam a sinergia."
+  },
+
+  {
+    "id": 76,
+    "curso": "pensamento-computacional",
+    "dificuldade": "facil",
+    "enunciado": "Em uma formação introdutória sobre resolução de problemas, o instrutor apresenta a estrutura conceitual do pensamento computacional. Considerando o referencial padrão, quais são seus quatro pilares?",
+    "alternativas": [
+      "Decomposição, reconhecimento de padrões, abstração e algoritmos",
+      "Variáveis, loops, funções e classes",
+      "Hardware, software, rede e dados",
+      "Análise, design, implementação e testes"
+    ],
+    "correta": 0,
+    "explicacao": "Os quatro pilares são decomposição, reconhecimento de padrões, abstração e algoritmos. As outras opções listam conceitos de outras áreas."
+  },
+  {
+    "id": 77,
+    "curso": "pensamento-computacional",
+    "dificuldade": "facil",
+    "enunciado": "Em um projeto acadêmico de grande escopo, um estudante recebe um problema complexo e não sabe por onde começar a estruturar a solução. Considerando o pilar adequado do pensamento computacional, em que consiste a decomposição?",
+    "alternativas": [
+      "Quebrar um problema grande em partes menores e mais gerenciáveis",
+      "Excluir partes do problema",
+      "Unificar todos os problemas em um só",
+      "Memorizar a solução pronta"
+    ],
+    "correta": 0,
+    "explicacao": "Decompor é dividir em subproblemas. As outras opções não descrevem o conceito."
+  },
+  {
+    "id": 78,
+    "curso": "pensamento-computacional",
+    "dificuldade": "facil",
+    "enunciado": "Em uma análise de dois exercícios distintos, um aluno percebe que ambos compartilham estrutura semelhante de solução. Considerando o pilar de reconhecimento de padrões, por que essa identificação é importante?",
+    "alternativas": [
+      "Permite reutilizar soluções já conhecidas em problemas semelhantes",
+      "Garante que todo problema seja único",
+      "Substitui a necessidade de algoritmos",
+      "Impede abstração"
+    ],
+    "correta": 0,
+    "explicacao": "Identificar padrões permite reaproveitar soluções. As demais opções negam o valor do pilar."
+  },
+  {
+    "id": 79,
+    "curso": "pensamento-computacional",
+    "dificuldade": "facil",
+    "enunciado": "Em uma modelagem de sistema de pedidos, uma equipe precisa decidir quais informações entram no modelo e quais ficam de fora para evitar excesso de complexidade. Considerando o pilar adequado, em que consiste a abstração?",
+    "alternativas": [
+      "Focar nos detalhes irrelevantes",
+      "Selecionar o essencial e ignorar detalhes desnecessários para o problema",
+      "Apagar dados do sistema",
+      "Adicionar complexidade desnecessária"
+    ],
+    "correta": 1,
+    "explicacao": "Abstrair é destacar o essencial e omitir detalhes. As outras opções confundem com remoção ou complexidade."
+  },
+  {
+    "id": 80,
+    "curso": "pensamento-computacional",
+    "dificuldade": "facil",
+    "enunciado": "Em uma documentação interna voltada a pessoas leigas, um time precisa registrar a definição mais simples e correta de algoritmo. Considerando o conceito formal, qual definição se aplica?",
+    "alternativas": [
+      "Uma sequência ordenada de passos para resolver um problema",
+      "Um tipo de hardware",
+      "Uma rede social",
+      "Um banco de dados"
+    ],
+    "correta": 0,
+    "explicacao": "Algoritmo = sequência ordenada de passos. As outras opções não definem algoritmo."
+  },
+  {
+    "id": 81,
+    "curso": "pensamento-computacional",
+    "dificuldade": "facil",
+    "enunciado": "Em uma residência conectada, vários dispositivos como geladeira, smartwatch e assistente de voz operam de forma integrada. Considerando o conceito apresentado no curso, a que se refere a computação pervasiva?",
+    "alternativas": [
+      "Presença da computação em diversos objetos e contextos do dia a dia",
+      "Computadores apenas em escritórios",
+      "Computação em papel",
+      "Computadores antigos"
+    ],
+    "correta": 0,
+    "explicacao": "Pervasiva = onipresente em objetos cotidianos (IoT, celulares, eletros). As demais reduzem o conceito."
+  },
+  {
+    "id": 82,
+    "curso": "pensamento-computacional",
+    "dificuldade": "facil",
+    "enunciado": "Em um formulário web, o usuário digita o nome e o sistema processa esse dado para gerar um cadastro. Considerando o modelo de processamento de dados, o que significa input nesse contexto?",
+    "alternativas": [
+      "Saída de informação",
+      "Entrada de dados a serem processados",
+      "Falha do sistema",
+      "Armazenamento permanente"
+    ],
+    "correta": 1,
+    "explicacao": "Input é entrada; output é saída. As outras opções confundem termos."
+  },
+  {
+    "id": 83,
+    "curso": "pensamento-computacional",
+    "dificuldade": "facil",
+    "enunciado": "Antes de implementar uma nova rotina, um desenvolvedor desenha quadrados, losangos e setas para visualizar a lógica do algoritmo. Considerando essa representação, o que é um fluxograma?",
+    "alternativas": [
+      "Representação gráfica do fluxo de um algoritmo com símbolos padronizados",
+      "Lista de compras",
+      "Cronograma de aula",
+      "Mapa geográfico"
+    ],
+    "correta": 0,
+    "explicacao": "Fluxograma visualiza passos do algoritmo com símbolos. As demais opções não correspondem."
+  },
+  {
+    "id": 84,
+    "curso": "pensamento-computacional",
+    "dificuldade": "facil",
+    "enunciado": "Em um sistema com restrição de acesso para maiores de 18 anos, o programa precisa decidir liberar ou bloquear conforme a idade informada. Considerando as estruturas básicas, qual é a função das estruturas condicionais?",
+    "alternativas": [
+      "Executar instruções com base em uma condição (verdadeira/falsa)",
+      "Repetir instruções para sempre sem critério",
+      "Apagar variáveis",
+      "Imprimir sempre o mesmo valor"
+    ],
+    "correta": 0,
+    "explicacao": "Condicionais (if/else) decidem com base em condições. Repetição é função de loops."
+  },
+  {
+    "id": 85,
+    "curso": "pensamento-computacional",
+    "dificuldade": "facil",
+    "enunciado": "Em um sistema de notificação que precisa enviar a mesma mensagem para 100 contatos sem replicar manualmente o código, uma desenvolvedora considera usar uma estrutura de repetição. Considerando esse caso, qual é a função dos loops?",
+    "alternativas": [
+      "Repetir instruções enquanto/quantas vezes for necessário",
+      "Decidir entre alternativas",
+      "Definir variáveis",
+      "Comentar o código"
+    ],
+    "correta": 0,
+    "explicacao": "Loops repetem instruções. Decisão é condicional, definição é declaração e comentário é documentação."
+  },
+  {
+    "id": 86,
+    "curso": "pensamento-computacional",
+    "dificuldade": "medio",
+    "enunciado": "Em uma discussão técnica sobre níveis de abstração, um desenvolvedor questiona por que escreve Python em vez de código de máquina diretamente. Considerando os fundamentos, qual a diferença entre linguagens de alto e baixo nível?",
+    "alternativas": [
+      "Estão mais próximas da linguagem humana e abstraem detalhes do hardware",
+      "São mais rápidas que qualquer outra coisa",
+      "Não precisam de tradução para a máquina",
+      "São usadas apenas em jogos"
+    ],
+    "correta": 0,
+    "explicacao": "Alto nível abstrai o hardware com sintaxe próxima do humano. Sempre passam por tradução (compilador/interpretador)."
+  },
+  {
+    "id": 87,
+    "curso": "pensamento-computacional",
+    "dificuldade": "medio",
+    "enunciado": "Em uma entrevista técnica, o candidato é instruído a esboçar a solução em pseudocódigo antes de implementar em qualquer linguagem específica. Considerando o objetivo dessa prática, por que o pseudocódigo é útil nesse momento?",
+    "alternativas": [
+      "Permite descrever a lógica de um algoritmo sem se prender à sintaxe de uma linguagem",
+      "Substitui o código real em produção",
+      "É executado diretamente por qualquer máquina",
+      "É exclusivo de Python"
+    ],
+    "correta": 0,
+    "explicacao": "Pseudocódigo descreve a lógica de forma independente da sintaxe. Não roda em máquina nem é exclusivo de uma linguagem."
+  },
+  {
+    "id": 88,
+    "curso": "pensamento-computacional",
+    "dificuldade": "medio",
+    "enunciado": "Em um sistema de avaliação, o programa precisa somar notas e verificar se a média ultrapassa um limite mínimo de aprovação. Considerando o processamento, quais operações lógico-aritméticas estão envolvidas?",
+    "alternativas": [
+      "Soma, subtração, comparação e operações booleanas (E/OU/NÃO)",
+      "Apenas operações de impressão",
+      "Apenas leitura de arquivos",
+      "Apenas envio de e-mails"
+    ],
+    "correta": 0,
+    "explicacao": "Inclui aritmética e lógica booleana. As demais são funções específicas, não a categoria geral."
+  },
+  {
+    "id": 89,
+    "curso": "pensamento-computacional",
+    "dificuldade": "medio",
+    "enunciado": "Em uma modelagem de solução complexa, um analista divide o problema em partes e remove detalhes não essenciais de cada uma delas. Considerando os pilares, por que abstração e decomposição se complementam?",
+    "alternativas": [
+      "Decompor revela partes; abstrair foca no essencial de cada parte, simplificando a solução",
+      "São opostas e incompatíveis",
+      "Ambas servem para criar bugs",
+      "Substituem algoritmos"
+    ],
+    "correta": 0,
+    "explicacao": "Decomposição segmenta; abstração simplifica cada segmento. As demais negam a relação."
+  },
+  {
+    "id": 90,
+    "curso": "pensamento-computacional",
+    "dificuldade": "medio",
+    "enunciado": "Em uma revisão de código, um desenvolvedor identifica que três funções diferentes possuem estrutura semelhante e podem ser generalizadas. Considerando o pilar de reconhecimento de padrões, a que essa identificação pode levar?",
+    "alternativas": [
+      "Criar soluções genéricas (reutilizáveis) aplicáveis a vários casos semelhantes",
+      "Resolver apenas um caso isolado",
+      "Tornar tudo único",
+      "Eliminar a necessidade de testes"
+    ],
+    "correta": 0,
+    "explicacao": "Padrões habilitam generalização e reuso. As outras opções contradizem o pilar."
+  },
+  {
+    "id": 91,
+    "curso": "pensamento-computacional",
+    "dificuldade": "medio",
+    "enunciado": "Em uma reunião interdisciplinar, uma pedagoga questiona por que o pensamento computacional seria útil em sala de aula, fora do contexto de TI. Considerando seu escopo, por que ele não é exclusivo de programadores?",
+    "alternativas": [
+      "É um modo de resolver problemas aplicável a diversas áreas além da TI",
+      "Só funciona em computador",
+      "Substitui qualquer outra habilidade",
+      "Exige diploma específico"
+    ],
+    "correta": 0,
+    "explicacao": "Os quatro pilares servem para qualquer área (negócios, educação, ciência etc.). As outras opções restringem indevidamente."
+  },
+  {
+    "id": 92,
+    "curso": "pensamento-computacional",
+    "dificuldade": "medio",
+    "enunciado": "Após processar os dados de uma planilha de vendas, um sistema gera um relatório consolidado em PDF. Considerando o modelo de processamento de dados, o que representa o output nesse fluxo?",
+    "alternativas": [
+      "A saída/resultado gerado após o processamento dos dados",
+      "A entrada inicial",
+      "Um tipo de erro",
+      "Um nome de hardware"
+    ],
+    "correta": 0,
+    "explicacao": "Output é o resultado final do processamento. Entrada é input."
+  },
+  {
+    "id": 93,
+    "curso": "pensamento-computacional",
+    "dificuldade": "medio",
+    "enunciado": "Antes do início da implementação de uma nova feature, o tech lead exige um fluxograma do comportamento esperado. Considerando o impacto sobre a qualidade, por que fluxogramas ajudam antes da codificação?",
+    "alternativas": [
+      "Permitem visualizar decisões e repetições e validar a lógica antes da implementação",
+      "Garantem que o código terá zero bugs",
+      "Substituem testes automatizados",
+      "Eliminam a necessidade de aprender linguagens"
+    ],
+    "correta": 0,
+    "explicacao": "Fluxograma valida lógica visualmente antes do código. Não substitui testes nem garante ausência de bugs."
+  },
+  {
+    "id": 94,
+    "curso": "pensamento-computacional",
+    "dificuldade": "medio",
+    "enunciado": "Em uma analogia didática, um instrutor usa uma receita culinária com passos exatos para explicar o conceito de algoritmo. Considerando a comparação, qual elemento da receita corresponde ao algoritmo em si?",
+    "alternativas": [
+      "A sequência de passos para preparar o bolo",
+      "A lista de ingredientes apenas",
+      "O nome do bolo",
+      "O preço dos ingredientes"
+    ],
+    "correta": 0,
+    "explicacao": "Algoritmo = sequência de passos. Ingredientes são insumos (inputs), não o algoritmo em si."
+  },
+  {
+    "id": 95,
+    "curso": "pensamento-computacional",
+    "dificuldade": "medio",
+    "enunciado": "Em um programa de cálculo, o sistema precisa guardar o total parcial enquanto soma diversos valores ao longo da execução. Considerando os fundamentos, qual é a função das variáveis em algoritmos?",
+    "alternativas": [
+      "Armazenar valores que podem ser usados e alterados durante o processamento",
+      "Apenas exibir mensagens fixas",
+      "Substituir loops",
+      "Conectar à internet"
+    ],
+    "correta": 0,
+    "explicacao": "Variável guarda valor manipulável. Não substitui loops nem conecta à rede por si só."
+  },
+  {
+    "id": 96,
+    "curso": "pensamento-computacional",
+    "dificuldade": "dificil",
+    "enunciado": "Um restaurante contrata uma consultoria para automatizar o fluxo de atendimento de pedidos, do recebimento à entrega. Considerando os quatro pilares do pensamento computacional, qual sequência aplica melhor essa abordagem?",
+    "alternativas": [
+      "Decompor o atendimento em etapas, identificar padrões entre pedidos, abstrair detalhes irrelevantes e criar algoritmos para cada etapa",
+      "Escrever código direto sem planejar",
+      "Memorizar todos os pedidos possíveis",
+      "Eliminar etapas críticas do atendimento"
+    ],
+    "correta": 0,
+    "explicacao": "A ordem decompor→padrões→abstrair→algoritmizar é a aplicação clássica dos pilares. As outras ignoram planejamento."
+  },
+  {
+    "id": 97,
+    "curso": "pensamento-computacional",
+    "dificuldade": "dificil",
+    "enunciado": "Em uma revisão de código, um desenvolvedor abstraiu tanto o modelo de pedidos que omitiu o controle de estoque, gerando inconsistência. Considerando os pilares, por que uma abstração mal feita pode prejudicar um algoritmo?",
+    "alternativas": [
+      "Pode omitir detalhes essenciais ao problema, gerando solução incorreta ou incompleta",
+      "Sempre torna o código mais rápido",
+      "Garante ausência de bugs",
+      "É irrelevante para a qualidade"
+    ],
+    "correta": 0,
+    "explicacao": "Abstrair demais omite o que importa, gerando soluções erradas. As outras opções são falsas."
+  },
+  {
+    "id": 98,
+    "curso": "pensamento-computacional",
+    "dificuldade": "dificil",
+    "enunciado": "Em um sistema educacional, é preciso criar um programa que receba notas de alunos, calcule a média e indique se foram aprovados. Considerando o pensamento computacional, qual estrutura mínima é necessária?",
+    "alternativas": [
+      "Input das notas, loop para somar, divisão para média, condicional para aprovação e output do resultado",
+      "Apenas um print fixo",
+      "Apenas um loop infinito",
+      "Apenas uma variável"
+    ],
+    "correta": 0,
+    "explicacao": "Combina input, loop, operação aritmética, condicional e output. As outras alternativas omitem etapas essenciais."
+  },
+  {
+    "id": 99,
+    "curso": "pensamento-computacional",
+    "dificuldade": "dificil",
+    "enunciado": "Após resolver vários exercícios semelhantes, um aluno percebe que novos desafios começam a ser resolvidos com mais agilidade. Considerando os pilares, por que reconhecer padrões acelera o aprendizado de programação?",
+    "alternativas": [
+      "Permite transferir soluções/estruturas já dominadas para novos contextos, reduzindo esforço cognitivo",
+      "Porque torna todo problema idêntico",
+      "Porque dispensa estudo",
+      "Porque elimina a necessidade de testes"
+    ],
+    "correta": 0,
+    "explicacao": "Padrões reaproveitáveis aceleram resolução de novos problemas. As demais distorcem o conceito."
+  },
+  {
+    "id": 100,
+    "curso": "pensamento-computacional",
+    "dificuldade": "dificil",
+    "enunciado": "Em um seminário sobre IoT, é solicitado um exemplo prático de computação pervasiva no cotidiano. Considerando o conceito apresentado no curso, qual cenário ilustra melhor essa ideia?",
+    "alternativas": [
+      "Geladeira inteligente que monitora estoque, smartwatch que mede batimentos e assistente de voz que controla luzes",
+      "Um único computador desktop em uma sala",
+      "Uma planilha impressa em papel",
+      "Uma calculadora científica isolada"
+    ],
+    "correta": 0,
+    "explicacao": "Computação pervasiva = embarcada em vários objetos do dia a dia (IoT). As demais são uso pontual e isolado de computação."
+  }
+]

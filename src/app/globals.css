@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #111111;
+  --fg: #ffffff;
+  --muted: #8a8a8a;
+  --border: #2a2a2a;
+  --card: #1a1a1a;
+  --brand-red: #E8432D;
+  --brand-green: #2EB442;
+  --brand-pink: #D93BBA;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+* { border-color: var(--border); box-sizing: border-box; }
+button:not(:disabled), a, [role="button"] { cursor: pointer; }
+
+/* ---------- focus acessível ---------- */
+:focus-visible {
+  outline: 2px solid #2EB442;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+a:focus-visible, button:focus-visible { border-radius: 8px; }
+
+/* ---------- keyframes ---------- */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes slideRight {
+  from { opacity: 0; transform: translateX(-10px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ---------- animações de entrada ---------- */
+.fade-up {
+  animation: fadeUp 0.35s ease both;
+}
+.fade-in {
+  animation: fadeIn 0.25s ease both;
+}
+.slide-right {
+  animation: slideRight 0.3s ease both;
+}
+
+/* ---------- stagger para listas ---------- */
+.stagger-1 { animation-delay: 0.05s; }
+.stagger-2 { animation-delay: 0.10s; }
+.stagger-3 { animation-delay: 0.15s; }
+.stagger-4 { animation-delay: 0.20s; }
+.stagger-5 { animation-delay: 0.25s; }
+.stagger-6 { animation-delay: 0.30s; }
+
+/* ---------- spinner ---------- */
+.spinner {
+  display: inline-block;
+  width: 16px; height: 16px;
+  border: 2px solid rgba(255,255,255,0.25);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+/* ---------- respeita preferência por menos movimento ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- utilitários ---------- */
+@layer utilities {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold rounded-full border border-neutral-700 transition-all active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed select-none;
+    min-height: 44px;
+  }
+  .btn:not(:disabled):hover {
+    @apply bg-neutral-800 border-neutral-600;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  }
+  .btn:not(:disabled):active {
+    transform: scale(0.96);
+    box-shadow: none;
+  }
+  .btn-primary {
+    @apply bg-[#2EB442] text-white border-[#2EB442];
+  }
+  .btn-primary:not(:disabled):hover {
+    background: #259837 !important;
+    border-color: #259837 !important;
+  }
+  .btn-brand {
+    @apply bg-[#E8432D] text-white border-[#E8432D];
+  }
+  .btn-brand:not(:disabled):hover {
+    background: #d03b28 !important;
+    border-color: #d03b28 !important;
+  }
+  .input {
+    @apply w-full px-4 py-3 bg-neutral-900 border border-neutral-700 rounded-2xl text-sm transition-all;
+    min-height: 48px;
+    outline: none;
+  }
+  .input:focus {
+    border-color: #2EB442;
+    box-shadow: 0 0 0 3px rgba(46,180,66,0.15);
+  }
+  .card {
+    @apply bg-[#1a1a1a] border border-neutral-800 rounded-2xl transition-all duration-200;
+  }
+  .card-hover:not(:disabled):hover {
+    border-color: #3a3a3a;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+  }
+  .muted { color: var(--muted); }
+}
