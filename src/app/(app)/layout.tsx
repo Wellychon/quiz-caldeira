@@ -42,6 +42,14 @@ export default async function AppLayout({ children }: { children: React.ReactNod
         </div>
       </header>
       <main id="main" className="flex-1 max-w-3xl w-full mx-auto px-4 py-6 pb-10 fade-in">{children}</main>
+      <a
+        href="https://instagram.com/jorgejambo"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="fixed bottom-3 right-3 z-50 text-[11px] text-white/30 hover:text-white/60 transition-colors select-none"
+      >
+        created by @jorgejambo
+      </a>
     </div>
   );
 }
