@@ -31,16 +31,16 @@ export default function CadastroPage() {
     <div
       className="min-h-screen flex flex-col items-center justify-center p-6"
       style={{
-        background: "#E8432D",
+        background: "#00D115",
         backgroundImage:
-          "linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px)",
+          "linear-gradient(rgba(0,0,0,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,0.08) 1px, transparent 1px)",
         backgroundSize: "28px 28px",
       }}
     >
       <div className="w-full max-w-sm">
         <div className="text-center mb-8">
-          <h1 className="text-3xl font-bold text-white">GC Quiz</h1>
-          <p className="text-white/70 text-sm mt-1">Trilha IA e Dados · Geração Caldeira</p>
+          <h1 className="text-3xl font-bold text-black">GC Quiz</h1>
+          <p className="text-black/60 text-sm mt-1">Trilha IA e Dados · Geração Caldeira</p>
         </div>
         <div className="bg-[#111111] rounded-3xl p-6 space-y-5 shadow-2xl">
           <h2 className="font-bold text-lg">Criar conta</h2>

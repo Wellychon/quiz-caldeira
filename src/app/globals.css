@@ -6,9 +6,9 @@
   --muted: #8a8a8a;
   --border: #2a2a2a;
   --card: #1a1a1a;
-  --brand-red: #E8432D;
-  --brand-green: #2EB442;
-  --brand-pink: #D93BBA;
+  --brand: #00D115;
+  --brand-purple: #743BFF;
+  --brand-pink: #FF47ED;
 }
 
 html, body {
@@ -23,7 +23,7 @@ button:not(:disabled), a, [role="button"] { cursor: pointer; }
 
 /* ---------- focus acessível ---------- */
 :focus-visible {
-  outline: 2px solid #2EB442;
+  outline: 2px solid #00D115;
   outline-offset: 3px;
   border-radius: 6px;
 }
@@ -99,18 +99,18 @@ a:focus-visible, button:focus-visible { border-radius: 8px; }
     box-shadow: none;
   }
   .btn-primary {
-    @apply bg-[#2EB442] text-white border-[#2EB442];
+    @apply bg-[#00D115] text-black border-[#00D115];
   }
   .btn-primary:not(:disabled):hover {
-    background: #259837 !important;
-    border-color: #259837 !important;
+    background: #00b312 !important;
+    border-color: #00b312 !important;
   }
   .btn-brand {
-    @apply bg-[#E8432D] text-white border-[#E8432D];
+    @apply bg-[#743BFF] text-white border-[#743BFF];
   }
   .btn-brand:not(:disabled):hover {
-    background: #d03b28 !important;
-    border-color: #d03b28 !important;
+    background: #6230e0 !important;
+    border-color: #6230e0 !important;
   }
   .input {
     @apply w-full px-4 py-3 bg-neutral-900 border border-neutral-700 rounded-2xl text-sm transition-all;
@@ -118,8 +118,8 @@ a:focus-visible, button:focus-visible { border-radius: 8px; }
     outline: none;
   }
   .input:focus {
-    border-color: #2EB442;
-    box-shadow: 0 0 0 3px rgba(46,180,66,0.15);
+    border-color: #00D115;
+    box-shadow: 0 0 0 3px rgba(0,209,21,0.15);
   }
   .card {
     @apply bg-[#1a1a1a] border border-neutral-800 rounded-2xl transition-all duration-200;

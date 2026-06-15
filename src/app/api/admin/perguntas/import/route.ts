@@ -9,6 +9,7 @@ export async function POST(req: Request) {
   const file = form.get("file") as File | null;
   const etapaId = Number(form.get("etapaId") ?? 0);
   if (!file || !etapaId) return NextResponse.json({ erro: "file e etapaId requeridos" }, { status: 400 });
+  if (file.size > 5 * 1024 * 1024) return NextResponse.json({ erro: "Arquivo muito grande (máx 5 MB)" }, { status: 413 });
 
   const text = await file.text();
   const { data, errors } = Papa.parse<string[]>(text, { skipEmptyLines: true });

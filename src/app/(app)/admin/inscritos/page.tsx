@@ -1,5 +1,6 @@
 import { requireAdmin } from "@/lib/auth";
 import { db } from "@/lib/db";
+import { ResetButton } from "./reset-button";
 
 export default async function InscritosPage() {
   await requireAdmin();
@@ -39,10 +40,7 @@ export default async function InscritosPage() {
                   <td className="px-4 py-2 muted text-xs">{etapas}</td>
                   <td className="px-4 py-2 text-right font-medium">{total}</td>
                   <td className="px-4 py-2 text-right">
-                    <form action="/api/admin/reset-senha" method="post">
-                      <input type="hidden" name="userId" value={u.id} />
-                      <button className="btn text-xs">Reset senha</button>
-                    </form>
+                    <ResetButton userId={u.id} />
                   </td>
                 </tr>
               );

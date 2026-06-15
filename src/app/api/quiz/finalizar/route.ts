@@ -20,6 +20,8 @@ export async function POST(req: Request) {
   const { data: tent } = await db.from("tentativas").select("*").eq("id", parsed.data.tentativaId).maybeSingle();
   if (!tent || tent.usuario_id !== u.id) return NextResponse.json({ erro: "Tentativa não encontrada" }, { status: 404 });
   if (tent.finalizada) return NextResponse.json({ erro: "Já finalizada" }, { status: 400 });
+  const duracaoMs = Date.now() - new Date(tent.iniciada_em).getTime();
+  if (duracaoMs > 90 * 60 * 1000) return NextResponse.json({ erro: "Tempo expirado" }, { status: 410 });
   if (parsed.data.respostas.length !== tent.total) return NextResponse.json({ erro: "Quantidade de respostas inválida" }, { status: 400 });
 
   const { data: perguntas } = await db

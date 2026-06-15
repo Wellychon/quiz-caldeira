@@ -81,7 +81,7 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
                   </span>
                   <span
                     className="font-bold text-sm px-3 py-1 rounded-full"
-                    style={{ background: "#2EB44220", color: "#2EB442" }}
+                    style={{ background: "#00D11520", color: "#00D115" }}
                   >
                     {l.pontos} pts
                   </span>

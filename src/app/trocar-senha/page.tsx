@@ -26,9 +26,9 @@ export default function TrocarSenhaPage() {
     <div
       className="min-h-screen flex flex-col items-center justify-center p-6"
       style={{
-        background: "#E8432D",
+        background: "#00D115",
         backgroundImage:
-          "linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px)",
+          "linear-gradient(rgba(0,0,0,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,0.08) 1px, transparent 1px)",
         backgroundSize: "28px 28px",
       }}
     >

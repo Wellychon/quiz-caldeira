@@ -24,9 +24,9 @@ type Tentativa = {
 };
 
 const DIFIC_COLOR: Record<string, string> = {
-  facil: "#2EB442",
-  medio: "#D93BBA",
-  dificil: "#E8432D",
+  facil: "#00D115",
+  medio: "#743BFF",
+  dificil: "#FF47ED",
 };
 
 export default function QuizClient({ tentativa, perguntas }: { tentativa: Tentativa; perguntas: Pergunta[] }) {
@@ -81,12 +81,12 @@ export default function QuizClient({ tentativa, perguntas }: { tentativa: Tentat
       <div className="space-y-5 max-w-lg mx-auto fade-up">
         <div className="card p-6 text-center space-y-3">
           <p className="muted text-sm">Resultado final</p>
-          <p className="text-5xl font-bold" style={{ color: "#2EB442" }}>{resultado.pontos}</p>
+          <p className="text-5xl font-bold" style={{ color: "#00D115" }}>{resultado.pontos}</p>
           <p className="muted text-sm">de {PONTOS_MAX} pontos · {resultado.acertos} de {perguntas.length} acertos</p>
           <div className="h-2 bg-neutral-800 rounded-full overflow-hidden mt-2">
             <div
               className="h-full rounded-full transition-all"
-              style={{ width: `${pct}%`, background: "#2EB442" }}
+              style={{ width: `${pct}%`, background: "#00D115" }}
             />
           </div>
         </div>
@@ -158,7 +158,7 @@ export default function QuizClient({ tentativa, perguntas }: { tentativa: Tentat
             className="h-full rounded-full transition-all"
             style={{
               width: `${((idx + (revelada ? 1 : 0)) / perguntas.length) * 100}%`,
-              background: "#E8432D",
+              background: "#743BFF",
             }}
           />
         </div>
