@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { requireUsuario } from "@/lib/auth";
 import { db } from "@/lib/db";
+import { PESO, PONTOS_MAX } from "@/lib/quiz";
 
 export default async function EtapaPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -35,7 +36,7 @@ export default async function EtapaPage({ params }: { params: Promise<{ id: stri
             </div>
             <div className="flex gap-3">
               <span>⭐</span>
-              <span><strong>Pontos:</strong> <span className="muted">1, 2 ou 3 por dificuldade — máximo 18 pts</span></span>
+              <span><strong>Pontos:</strong> <span className="muted">{PESO.facil}, {PESO.medio} ou {PESO.dificil} por dificuldade — máximo {PONTOS_MAX} pts</span></span>
             </div>
             <div className="flex gap-3">
               <span>🔁</span>

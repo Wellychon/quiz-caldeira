@@ -7,18 +7,21 @@ async function calcularRanking(etapaId?: number) {
   // JOIN para pegar nome do usuário na mesma query — sem segundo roundtrip
   let q = db
     .from("tentativas")
-    .select("usuario_id, etapa_id, pontos, usuario:usuario_id(nome)")
-    .eq("finalizada", true);
+    .select("usuario_id, etapa_id, pontos, finalizada_em, usuario:usuario_id(nome)")
+    .eq("finalizada", true)
+    .order("finalizada_em", { ascending: true });
   if (etapaId) q = q.eq("etapa_id", etapaId);
   const { data } = await q;
-  const melhor = new Map<string, { nome: string; porEtapa: Map<number, number> }>();
+  // Conta só a 1ª tentativa finalizada de cada etapa por usuário — evita que o usuário
+  // erre de propósito pra ver o gabarito (feedback imediato) e refaça pra pontuar máximo.
+  const primeira = new Map<string, { nome: string; porEtapa: Map<number, number> }>();
   for (const t of data ?? []) {
     const nome = (t.usuario as unknown as { nome: string } | null)?.nome ?? "—";
-    const entry = melhor.get(t.usuario_id) ?? { nome, porEtapa: new Map() };
-    entry.porEtapa.set(t.etapa_id, Math.max(entry.porEtapa.get(t.etapa_id) ?? 0, t.pontos));
-    melhor.set(t.usuario_id, entry);
+    const entry = primeira.get(t.usuario_id) ?? { nome, porEtapa: new Map() };
+    if (!entry.porEtapa.has(t.etapa_id)) entry.porEtapa.set(t.etapa_id, t.pontos);
+    primeira.set(t.usuario_id, entry);
   }
-  return Array.from(melhor.entries())
+  return Array.from(primeira.entries())
     .map<Linha>(([uid, { nome, porEtapa }]) => ({
       usuario_id: uid,
       nome,
